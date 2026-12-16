@@ -2,6 +2,13 @@
 
 What changed in each version of [Open with](https://play.google.com/store/apps/details?id=com.openwith.app), newest first. The same text as the app's What's new page.
 
+## 1.5
+
+- Pick a file: when an app asks you to choose a file and Android shows its list of apps, Open with can be one of them and show its own chooser. The app you pick sends the file straight back. Switch it on in Content types.
+- When an app has more than one screen for what you're opening, such as a file manager's reader for PDFs, tapping the app lets you choose which screen. A small arrow on its icon shows which apps do this.
+- The icon picker can choose a picture with any app that picks images, such as your gallery app.
+- On a content type's Apps page, apps you switched off sit below the others, so the list is easier to put in order.
+
 ## 1.4
 
 - Google Maps links, short ones included, now open in apps like Uber that only take a location. A short link is looked up with Google first when the app you picked can't open it.

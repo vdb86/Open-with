@@ -25,31 +25,12 @@ Android decides which app opens your links, files and shares, and since Android 
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 1.4
+## 🆕 What's new in 1.5
 
-- Google Maps links, short ones included, now open in apps like Uber that only take a location. A short link is looked up with Google first when the app you picked can't open it.
-- The remembered app now fits the link: an app you picked for its own links is no longer suggested for every other link.
-- Change links on the Links page turns a link into another before an app is chosen: an embed site back to the original, a Shorts video as a normal one, or a parameter taken out. The chooser can offer the original and each version.
-- Appearance has new settings for how apps and buttons look: highlight colour, outlines, fills and button shape. The chosen mode or link button is now marked the same way as the selected app.
-- The countdown's ring and seconds can be hidden separately, and the seconds can sit at the top. Both are in Appearance, also per content type.
-- App names can take up to three lines, and the chooser can close with a different animation than it opens with.
-- An Always ask rule can give its chooser a look of its own.
-- Rule templates can ask first, with their app already selected, instead of opening it directly. New templates for YouTube Music, Spotify, TIDAL, the Play Store and Google Maps.
-- Modes can be switched off as a whole without losing them.
-- The Content types list shows each type's status next to its icon.
-- When something you share contains a link, Open as link in the chooser opens it like a tapped link. Shared items can also list apps that don't take shares; they open the link instead.
-- On the Links page, "Change the link for an app" is for apps that take a link only in their own form, such as with text added in front. The chooser offers them for their websites, and they always get the link in that form.
-- Remember Private: Private stays on for your next links until you switch it off. Always ask rules can start it on too.
-- In-app view: choose apps that do the opposite of your setting, and let the chooser remember your choice per app or for all. Rules can now open in the browser or keep the in-app view, on Always ask too.
-- New chooser buttons: Share with, Edit rule, and your own buttons that send a link to an app in one tap.
-- Put the chooser's buttons in your own order, and fill the apps from the right.
-- Rules can have their own icon, and Always ask rules their own countdown.
-- Modes can switch on by themselves with the network: on Wi-Fi, on mobile data, with no connection, while roaming or on a mobile network you name.
-- Appearance lists every chooser button in one place: switch it on or off, drag it into your own order and give it your own icon. The icons beside the link too.
-- The Rules tab points out rules that can never apply, such as one hidden by another rule with the same conditions, and says why.
-- When shared text holds an address, phone number or email address, Open as link opens it. With several links or items, it lists them to pick from.
-- Share rules with another phone: pick them on the Rules tab and send or save them as one file. Import rules there adds them next to the rules already on the phone, with the modes they use.
-- With TalkBack on, the chooser waits for your choice and says which app is selected. General has a switch to keep the countdown, read out loud.
+- Pick a file: when an app asks you to choose a file and Android shows its list of apps, Open with can be one of them and show its own chooser. The app you pick sends the file straight back. Switch it on in Content types.
+- When an app has more than one screen for what you're opening, such as a file manager's reader for PDFs, tapping the app lets you choose which screen. A small arrow on its icon shows which apps do this.
+- The icon picker can choose a picture with any app that picks images, such as your gallery app.
+- On a content type's Apps page, apps you switched off sit below the others, so the list is easier to put in order.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -99,6 +80,8 @@ Bug reports are much easier to act on with a debug log attached: turn on the Deb
 - **Suggestions from your own habits** - switch on Suggest rules and Open with notices when you keep picking the same app for a website, a sender or a content type, and offers the rule: one app, Always ask between the apps you use, a rule for working hours, opening without asking, or removing tracking. It counts websites by name only, on your phone.
 - **Every kind of content** - links, video and audio streams, live streams (rtsp, rtmp), images, audio and video files, PDFs, ebooks, comic books, Word, Excel and PowerPoint files, text, archives, APKs, torrents, calendar files and subscriptions, contact cards, GPS tracks, map locations, navigation, email addresses, phone numbers, text messages, 2FA setup links, crypto payment links, Play Store links, web searches and shared items. Add your own file types too, each with an icon you pick (a Material icon, a picture or one from your icon pack).
 - **A page for each content type** - its own default app (star it on the Apps page), "open without asking", which apps it offers and in what order, the last ones remembered (an app picked for its own links is only suggested again for links it can open), its own countdown and its own look. The chooser's Settings button takes you straight there.
+- **Pick a file** - when an app asks you to choose a file and Android shows its list of apps, Open with can be one of them: its own chooser opens, and the app you pick sends the file straight back. Off until you switch it on in Content types.
+- **An app's other screens** - when an app has more than one screen for what you're opening, such as a file manager's reader for PDFs, a small arrow marks it in the chooser and a tap lets you choose which screen.
 - **A chooser you can make your own** - a countdown paused by any touch (its ring and seconds can be hidden separately), grid or list, apps filled from the left or the right, sizes, corners, width and position on screen, Material You colours from your wallpaper or your own, a highlight colour, outlines, fills and button shapes, and over 40 open and close animations, all with a live preview. An Always ask rule can give its chooser a look of its own.
 - **Buttons your way** - Appearance lists every button in the chooser: switch each one on or off, drag it into your own order and give it your own icon (a Material icon, a picture or one from your icon pack). The same for the copy, edit and share icons beside the link.
 - **Do more than open** - copy, edit, clean the tracking out of or share a link before it opens, show it as a QR code, hand it to your download manager, or send it to your read-later or notes app with **Later**. Add your own **send buttons** that hand a link to any app in one tap, with that app's icon or one you pick. **Share with** offers Open with's own list of apps to share to, and **Edit rule** opens the rule that decided the chooser. Copy a map location, phone number or email address, add a number or address to your contacts, open a place on a web map, save a copy of a file, or hand anything over to Android's own list.
@@ -155,16 +138,16 @@ A rule can list several things to react to ("these websites or these files"), ea
 
 <div align="center">
 
-<img src="Screenshots/Chooser.jpg" alt="The chooser over a messaging app, with the countdown ring on the preselected browser" width="30%" />
-<img src="Screenshots/Work%20rule.jpg" alt="A rule sending links opened from Slack and Discord to Chrome" width="30%" />
-<img src="Screenshots/Rules.jpg" alt="The Rules tab with six rules and their automatic names" width="30%" />
+<img src="Screenshots/1.%20Chooser.jpg" alt="The chooser with the countdown ring on the preselected browser, Original and Cleaned versions of the link, and its buttons" width="30%" />
+<img src="Screenshots/2.%20Private%20tabs%20from%20any%20app.jpg" alt="The chooser with Private on: tap a browser to open the link in a private tab" width="30%" />
+<img src="Screenshots/3.%20Work%20rule.jpg" alt="A rule for links opened from Slack and Discord, only in Work mode, Monday to Friday 09:00 to 17:00" width="30%" />
 
-<img src="Screenshots/Content%20types.jpg" alt="The Content types tab: links, streams and files, each with its own default app" width="30%" />
-<img src="Screenshots/Long%20press.jpg" alt="The chooser with an app held down: open once, always open this website here, or just for a while" width="30%" />
-<img src="Screenshots/Navigation.jpg" alt="The chooser in list mode on a map location, offering Maps, Waze and Yandex Maps" width="30%" />
+<img src="Screenshots/4.%20Rules%20tab.jpg" alt="The Rules tab with the rules check-up pointing out a rule that never opens" width="30%" />
+<img src="Screenshots/5.%20Cleaner%20links%20before%20they%20open.jpg" alt="The chooser offering the original link, a cleaned one and the x.com version of an embed link" width="30%" />
+<img src="Screenshots/6.%20Content%20types.jpg" alt="The Content types tab: each type with its default app and a tick when it is set up" width="30%" />
 
-<img src="Screenshots/Appearance.jpg" alt="The Appearance page with the live preview of a restyled chooser" width="30%" />
-<img src="Screenshots/Help.jpg" alt="Why isn't this working?, with setup checks and the steps for this phone" width="30%" />
+<img src="Screenshots/7.%20Navigation.jpg" alt="The chooser on a map location, offering Maps, Waze and Yandex Maps" width="30%" />
+<img src="Screenshots/8.%20Appearance.jpg" alt="A restyled chooser: outlined app tiles without names and outlined buttons" width="30%" />
 
 </div>
 

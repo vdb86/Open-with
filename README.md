@@ -14,6 +14,8 @@
   </a>
 </p>
 
+🌐 **[pleiades7.com/open-with](https://pleiades7.com/open-with)**
+
 *Dedicated to my son Mihajlo.*
 
 </div>
@@ -201,6 +203,14 @@ If something reads wrong in your language, please [report it](../../issues/new?t
 ## 🙏 Thanks
 
 Thanks to [TripleEYE](https://github.com/TripleEYE) for reviews, feedback and suggestions.
+
+---
+
+## ✉️ Contact and privacy
+
+- **Website:** [pleiades7.com/open-with](https://pleiades7.com/open-with)
+- **Email:** [info@pleiades7.com](mailto:info@pleiades7.com?subject=Open%20with)
+- **Privacy policy:** [pleiades7.com/privacy/open-with.html](https://pleiades7.com/privacy/open-with.html)
 
 ---
 
